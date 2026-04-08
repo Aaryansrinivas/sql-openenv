@@ -3,11 +3,19 @@ name = "sql-openenv"
 version = "0.1.0"
 description = "SQL OpenEnv Hackathon Submission"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.13"
 
 dependencies = [
-    "openai>=1.0.0"
+"openenv>=0.1.13",
+"openai>=1.0.0",
+"fastapi",
+"uvicorn",
+"pydantic",
+"gradio"
 ]
+
+[project.scripts]
+server = "app:app"
 
 [build-system]
 requires = ["setuptools>=61.0"]
