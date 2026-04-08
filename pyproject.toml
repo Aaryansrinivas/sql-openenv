@@ -1,0 +1,14 @@
+[project]
+name = "sql-openenv"
+version = "0.1.0"
+description = "SQL OpenEnv Hackathon Submission"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "openai>=1.0.0"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
