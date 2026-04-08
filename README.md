@@ -229,6 +229,4 @@ docker run -p 7860:7860 sql-openenv
 
 ---
 
-## 📜 License
 
-MIT
